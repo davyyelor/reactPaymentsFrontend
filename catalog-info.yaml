@@ -1,0 +1,18 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: reactPaymentsFrontend
+  description: react-payments-frontend es una aplicación frontend desarrollada en React que proporciona la interfaz de usuario para la gestión de pagos. Permite visualizar, procesar y administrar transacciones de forma intuitiva, conectándose con los servicios backend encargados de la lógica de negocio.
+  tags:
+    - react
+    - frontend
+    - javascript
+spec:
+  type: website
+  lifecycle: production
+  owner: user:davidelorzag
+
+  links:
+    - url: https://github.com/davyyelor/reactPaymentsFrontend
+      title: Repositorio GitHub
+      icon: github
